@@ -1,0 +1,10 @@
+target/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.class
+*.log
+__pycache__/
+*.pyc
+kitap-build/
